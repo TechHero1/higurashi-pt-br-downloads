@@ -1,6 +1,6 @@
-# Higurashi no Naku Koro ni (Português Brasileiro)
+# Higurashi no <span style="color:red">Na</span>ku Koro ni (Português Brasileiro)
 
-Links de download para baixar as traduções em Português Brasileiro de _Higurashi no Naku Koro ni Hou_, compatíveis com o [_07th-Mod_](https://07th-mod.com).
+Links de download para baixar as traduções em Português Brasileiro de _Higurashi no <span style="color:red">Na</span>ku Koro ni Hou_, compatíveis com o [_07th-Mod_](https://07th-mod.com).
 
 > Veja o progresso da tradução (Miracle Translations) [aqui](https://docs.google.com/spreadsheets/d/1DJBlp_bFBwAQXBYrzT40BAT_f6Fqlx79bGgSV1eawLs).
 
@@ -34,12 +34,12 @@ Epílogo - Saikoroshi ***(em breve)***
 
 ### Kuradashi
 
-Uma compilação de Fragmentos baseados em conceitos descartados da versão final de Higurashi no Naku Koro ni, lançados como livreto e adaptados para o formato de visual novel por fãs.
+Uma compilação de Fragmentos baseados em conceitos descartados da versão final de Higurashi no <span style="color:red">Na</span>ku Koro ni, lançados como livreto e adaptados para o formato de visual novel por fãs.
 
 [Página da tradução](https://kikachangames.github.io/kuradashi/)
 
 ### Ace Higurashi Attorney: A Reviravolta do Curry
 
-Um jogo de Higurashi no Naku Koro ni feito por fãs que parodia a franquia Ace Attorney.
+Um jogo de Higurashi no <span style="color:red">Na</span>ku Koro ni feito por fãs que parodia a franquia Ace Attorney.
 
 [Página da tradução](https://kikachangames.github.io/Higurashi-Ace-Attorney-A-Reviravolta-do-Curry/)
