@@ -43,3 +43,9 @@ Uma compilação de Fragmentos baseados em conceitos descartados da versão fina
 Um jogo de Higurashi no <span style="color:red">Na</span>ku Koro ni feito por fãs que parodia a franquia Ace Attorney.
 
 [Página da tradução](https://kikachangames.github.io/Higurashi-Ace-Attorney-A-Reviravolta-do-Curry/)
+
+### Minijogos Esquecidos
+
+Minijogos exclusivos das versões originais de Higurashi no <span style="color:red">Na</span>ku Koro ni, lançadas pela 07th Expansion na Comiket entre 2002 e 2004.
+
+[Página da tradução](https://kikachangames.github.io/higurashi-minijogos/)
